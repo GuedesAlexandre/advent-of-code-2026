@@ -19,3 +19,6 @@ main = do
   let top3 = take 3 (map fst (sortByCount (frequencies ids)))
   putStrLn ("Top 3 : " ++ show top3)
   putStrLn ("Partie 1 : " ++ show (product top3))
+  let bottom3 = take 3 (map fst (reverse (sortByCount (frequencies ids))))
+  putStrLn ("Bottom 3 : " ++ show bottom3)
+  putStrLn ("Partie 2 : " ++ show (product bottom3))
